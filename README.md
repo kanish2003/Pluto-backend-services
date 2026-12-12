@@ -1,6 +1,6 @@
 # Pluto – EV Delivery Fleet Allocation Backend
 
-System design and reference implementation of the backend for an electric-vehicle delivery fleet: assigning riders to orders, routing them to a hub or a charger after each delivery, and re-allocating when a vehicle breaks down.
+System design and reference implementation of the backend for an electric-vehicle delivery fleet: assigning riders to orders, routing them to a hub or a charger after each delivery, and re-allocating when a vehicle breaks down. Written in response to Pluto's backend design assignment; see the [problem statement](docs/problem-statement.md).
 
 **Stack:** Java 17 · Spring Boot · Spring Data JPA · PostgreSQL · Lombok · Micrometer Tracing · Google Maps routing (behind an interface)
 
@@ -58,6 +58,7 @@ The full design, with diagrams, worked examples and edge cases, is in [`docs/`](
 
 | Document | Covers |
 |---|---|
+| [Problem statement](docs/problem-statement.md) | The assignment brief and what each part asks for |
 | [System design](docs/pluto-system-design.md) | High-level flow, services, queues, data ownership |
 | [Part 1 – Product & system approach](docs/part1-product-and-system-approach.md) | Components, service interactions, order lifecycle |
 | [Part 2 – Vehicle allocation backend](docs/part2-vehicle-allocation-backend.md) | Allocation inputs, constraints and strategies |
